@@ -10,6 +10,14 @@
         <language>fr</language>
         <item>
             <title>1.0</title>
+            <pubDate>Sat, 12 Dec 2026 11:20:46 -0500</pubDate>
+            <sparkle:version>12</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://mede2026.github.io/pnyx-privacy/releases/Pnyx-Mac-1.0.zip" length="29203669" type="application/octet-stream" sparkle:edSignature="cxmi6IA1ibRUyQO8aFbDx99NDTQFl0uM1Q/gQAhCFiNmX9IUOBHhSfKkekaC8bm/SRVbpU0hRrEzP93rKGp4Cw=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Tue, 15 Sep 2026 21:05:22 -0400</pubDate>
             <sparkle:version>11</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
